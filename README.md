@@ -5,7 +5,7 @@ Speech decoding from intracranial recordings (UCLA, 2024). Linguae-NeuroAI team,
 ## Contents
 
 - `live_decoder_standalone.html`: self-contained demo of the live speech decoder for patient 567.
-  Download it and open it in a browser, then press play; it needs no server and no other files.
+  Open the live demo link below (or download the file and open it in a browser), then press play.
 
 ## The demo
 
@@ -18,8 +18,11 @@ Three minutes of the movie (block 6, 26:20 to 29:20), held out from training
 - Green shading: decoder says speech (probability above 0.5).
 - Bottom strip: the whole segment; click to jump.
 
+## Live demo
+
+https://linguae-neuroai.github.io/speech-decoding-ucla-24/live_decoder_standalone.html
+
 ## Data note
 
 The HTML embeds the movie audio for this segment, the word-level transcript and decoder
-outputs derived from patient recordings. Keep this repository private unless sharing has
-been cleared (patient data agreement, and rights on the movie audio).
+outputs derived from patient recordings.
